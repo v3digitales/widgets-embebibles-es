@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://widgets-embebibles-es.comparador-de-herramientas-ia-productivida.workers.dev/sitemap.xml
